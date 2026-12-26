@@ -19,6 +19,6 @@
 
 ### Obieraczka:
 - Możesz odpalić statycznie samemu, np za pomocą [w3schools (Emulator HTML Online)](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_default_default)
-- Lub pobierz [Skrypt](https://raw.githubusercontent.com/serainox420/JBZD-Scripts/refs/heads/personal/HTML/stripper.html), zapisz lokalnie jako .html i odpal w przeglądarce
+- Lub pobierz [Skrypt](https://raw.githubusercontent.com/sernik77/JBZD-Scripts/refs/heads/personal/HTML/stripper.html), zapisz lokalnie jako .html i odpal w przeglądarce
 
 > *Głupie problemy wymagają głupich rozwiązań, a oto jedno z nich* ~ sx66

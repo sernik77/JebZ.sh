@@ -10,7 +10,7 @@
 ```js
 <p>
 <script type="text/javascript">// <![CDATA[
-window.location.href = 'https://serainox420.github.io/bruh';
+window.location.href = 'https://sernik77.github.io/bruh';
 // ]]></script>
 </p>
 ```
